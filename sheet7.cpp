@@ -1,6 +1,6 @@
 #include <iostream>  
 using namespace std;
-int main(){
+int main(){ 
     
     int n = 4, k = 2;
     cout << ++n <<endl;

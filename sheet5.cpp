@@ -4,7 +4,7 @@ using namespace std;
 int main() {
     int seconds;
     cout << "enter seconds: ";
-    cin >> seconds;
+    cin >> seconds; 
 
     int hours = seconds / 3600;
     int minutes = (seconds % 3600) / 60;

@@ -6,4 +6,4 @@ int main() {
     cout << "minutes in year = " << minutes << endl;
 
     return 0;
-}
+} 
